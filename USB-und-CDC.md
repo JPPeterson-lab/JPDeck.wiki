@@ -32,6 +32,7 @@ Zeilenbasiert, Abschluss mit Enter (`\n` oder `\r\n`), Groß-/Kleinschreibung eg
 | `ICONBEGIN <id> <w> <h>` / `ICONDATA <base64>` / `ICONEND` | Icon hochladen (je `OK`/`ERR …`) |
 | `ICONLIST` / `ICONGET <id>` / `ICONDEL <id>` | Icons auflisten, lesen (`ICON <w> <h> <base64>`), löschen |
 | `REDRAW` | ganzes Display neu zeichnen → `OK` |
+| `PANEL` | Display-Ansteuerung (Panel-DMA) neu starten → `OK` |
 | `STATUS` | eine Zeile: Version, Laufzeit, Speicher, Flush-Zeiten |
 | `LOG` | die letzten 64 Ereignisse, eingerahmt von `--- LOG Anfang ---` / `--- LOG Ende ---` |
 
@@ -72,6 +73,7 @@ Line based, terminated with Enter (`\n` or `\r\n`), case-insensitive, baud rate 
 | `ICONBEGIN <id> <w> <h>` / `ICONDATA <base64>` / `ICONEND` | upload an icon (each `OK`/`ERR …`) |
 | `ICONLIST` / `ICONGET <id>` / `ICONDEL <id>` | list, read (`ICON <w> <h> <base64>`), delete icons |
 | `REDRAW` | redraw the whole display → `OK` |
+| `PANEL` | restart the display drive (panel DMA) → `OK` |
 | `STATUS` | one line: version, uptime, memory, flush times |
 | `LOG` | the last 64 events, framed by `--- LOG Anfang ---` / `--- LOG Ende ---` |
 
