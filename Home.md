@@ -1,0 +1,33 @@
+# DeckPad Wiki
+
+**[Deutsch](#deutsch) · [English](#english)**
+
+---
+
+## Deutsch
+
+DeckPad ist ein **Stream-Deck-artiges Touch-Pad** auf dem Waveshare ESP32-S3-Touch-LCD-7B (7", 1024×600). Kacheln auf dem Display lösen am Windows-PC Lautstärke, Medientasten und Tastenkombinationen aus. Für den PC ist das Board eine **Tastatur plus ein COM-Port**. Tasten und Einstellungen sind in **Profilen** abgelegt, pro Programm eines. Zusätzlich gibt es einen Taschenrechner und einen Küchentimer mit Stoppuhr. Das Projekt läuft in der **Arduino IDE**, ohne WLAN und ohne OTA.
+
+| Seite | Inhalt |
+|---|---|
+| [Hardware](Hardware) | Board, die zwei USB-Buchsen, USB/CAN-Umschaltung, Speicher |
+| [Inbetriebnahme](Inbetriebnahme) | Einstellungen der Arduino IDE, Flashen, erster Test am PC |
+| [Profile](Profile) | Profile, Kacheln, Aktionen, Tastennamen, JSON-Format |
+| [USB und CDC](USB-und-CDC) | wie sich das Board am PC anmeldet, COM-Befehle |
+| [Diagnose und Fehlersuche](Diagnose-und-Fehlersuche) | PC erkennt nichts, Tasten reagieren nicht, Speicher |
+| [Entwicklung](Entwicklung) | Projektstruktur, PicoPixel-Export, Partitionen, Release-Ablauf |
+
+---
+
+## English
+
+DeckPad is a **Stream-Deck-style touch pad** on the Waveshare ESP32-S3-Touch-LCD-7B (7", 1024×600). Tiles on the display trigger volume, media keys and key combinations on the Windows PC. To the PC the board is a **keyboard plus a COM port**. Keys and settings are stored in **profiles**, one per program. There is also a calculator and a kitchen timer with stopwatch. The project builds in the **Arduino IDE**, with no Wi-Fi and no OTA.
+
+| Page | Content |
+|---|---|
+| [Hardware](Hardware) | board, the two USB ports, USB/CAN switch, storage |
+| [Getting started](Inbetriebnahme) | Arduino IDE settings, flashing, first test on the PC |
+| [Profiles](Profile) | profiles, tiles, actions, key names, JSON format |
+| [USB and CDC](USB-und-CDC) | how the board enumerates on the PC, COM commands |
+| [Troubleshooting](Diagnose-und-Fehlersuche) | PC detects nothing, keys do not react, memory |
+| [Development](Entwicklung) | project structure, PicoPixel export, partitions, release routine |
