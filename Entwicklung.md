@@ -17,7 +17,8 @@
 | `src/app/` | `profiles.*` (Dateien), `deck_actions.*` (Aktionen), `deck_ui.*` (Kacheln, Einstellungen), `navigation.*`, `calculator.cpp`, `timer_screen.cpp` |
 | `src/ui/` | **PicoPixel-Export**, nicht von Hand ändern |
 | `partitions.csv`, `build_opt.h` | Partitionstabelle, Compiler-Schalter |
-| `tools/` | `deploy_ui.sh`, `bump_version.sh` |
+| `tools/` | `deploy_ui.sh`, `bump_version.sh`, `deploy_editor.sh`; `tools/editor/` der Profil-Editor |
+| `docs/` | GitHub Pages: `index.html` ist eine Kopie des Editors |
 
 Regel: `usb/` kennt keine Kacheln; `deck_ui.cpp` kennt kein USB.
 
@@ -37,7 +38,7 @@ Typ in `deck_actions.h` ergänzen, Namen in `TYPE_NAMES`, Ausführung in `execut
 In `src/usb/usb_cdc.cpp` eine Funktion schreiben und in `CMDS[]` eintragen. Zeilenlänge `CDC_LINE_MAX` für größere Nachrichten anheben (der Empfangspuffer hat 8 KB).
 
 ### Release-Ablauf
-`bash tools/bump_version.sh <alt> <neu>`, `CHANGELOG.md` und `CHANGELOG.en.md` ergänzen, DEVLOG-Eintrag, kompilieren, committen.
+Nach Änderungen am Editor `bash tools/deploy_editor.sh` (Pages-Kopie). `bash tools/bump_version.sh <alt> <neu>`, `CHANGELOG.md` und `CHANGELOG.en.md` ergänzen, DEVLOG-Eintrag, kompilieren, committen.
 
 ---
 
@@ -54,7 +55,8 @@ In `src/usb/usb_cdc.cpp` eine Funktion schreiben und in `CMDS[]` eintragen. Zeil
 | `src/app/` | `profiles.*` (files), `deck_actions.*` (actions), `deck_ui.*` (tiles, settings), `navigation.*`, `calculator.cpp`, `timer_screen.cpp` |
 | `src/ui/` | **PicoPixel export**, do not edit by hand |
 | `partitions.csv`, `build_opt.h` | partition table, compiler switches |
-| `tools/` | `deploy_ui.sh`, `bump_version.sh` |
+| `tools/` | `deploy_ui.sh`, `bump_version.sh`, `deploy_editor.sh`; `tools/editor/` the profile editor |
+| `docs/` | GitHub Pages: `index.html` is a copy of the editor |
 
 Rule: `usb/` knows nothing about tiles; `deck_ui.cpp` knows nothing about USB.
 
@@ -71,4 +73,4 @@ Add the type in `deck_actions.h`, the name in `TYPE_NAMES`, the execution in `ex
 Write a function in `src/usb/usb_cdc.cpp` and add it to `CMDS[]`. Raise `CDC_LINE_MAX` for larger messages (the receive buffer is 8 KB).
 
 ### Release routine
-`bash tools/bump_version.sh <old> <new>`, extend `CHANGELOG.md` and `CHANGELOG.en.md`, add a DEVLOG entry, compile, commit.
+After editor changes `bash tools/deploy_editor.sh` (Pages copy). `bash tools/bump_version.sh <old> <new>`, extend `CHANGELOG.md` and `CHANGELOG.en.md`, add a DEVLOG entry, compile, commit.
