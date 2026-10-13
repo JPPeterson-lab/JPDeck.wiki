@@ -27,6 +27,9 @@ Zeilenbasiert, Abschluss mit Enter (`\n` oder `\r\n`), Groß-/Kleinschreibung eg
 | `DEL <id>` | Profil löschen (das letzte bleibt) → `OK` / `ERR …` |
 | `USE <id>` | Profil auf dem Gerät aktivieren → `OK` / `ERR …` |
 | `TIME <Unix-Sekunden UTC>` | Uhrzeit setzen → `OK` |
+| `ACTIVE <programm.exe>` | Vordergrundprogramm melden (PC-Helfer) → `OK` / `OK aus` |
+| `ICONBEGIN <id> <w> <h>` / `ICONDATA <base64>` / `ICONEND` | Icon hochladen (je `OK`/`ERR …`) |
+| `ICONLIST` / `ICONGET <id>` / `ICONDEL <id>` | Icons auflisten, lesen (`ICON <w> <h> <base64>`), löschen |
 | `STATUS` | eine Zeile: Version, Laufzeit, Speicher, Flush-Zeiten |
 | `LOG` | die letzten 64 Ereignisse, eingerahmt von `--- LOG Anfang ---` / `--- LOG Ende ---` |
 
@@ -62,6 +65,9 @@ Line based, terminated with Enter (`\n` or `\r\n`), case-insensitive, baud rate 
 | `DEL <id>` | delete a profile (the last one stays) → `OK` / `ERR …` |
 | `USE <id>` | activate a profile on the device → `OK` / `ERR …` |
 | `TIME <unix seconds UTC>` | set the time → `OK` |
+| `ACTIVE <program.exe>` | report foreground program (PC helper) → `OK` / `OK aus` |
+| `ICONBEGIN <id> <w> <h>` / `ICONDATA <base64>` / `ICONEND` | upload an icon (each `OK`/`ERR …`) |
+| `ICONLIST` / `ICONGET <id>` / `ICONDEL <id>` | list, read (`ICON <w> <h> <base64>`), delete icons |
 | `STATUS` | one line: version, uptime, memory, flush times |
 | `LOG` | the last 64 events, framed by `--- LOG Anfang ---` / `--- LOG Ende ---` |
 

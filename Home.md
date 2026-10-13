@@ -13,6 +13,7 @@ DeckPad ist ein **Stream-Deck-artiges Touch-Pad** auf dem Waveshare ESP32-S3-Tou
 | [Hardware](Hardware) | Board, die zwei USB-Buchsen, USB/CAN-Umschaltung, Speicher |
 | [Inbetriebnahme](Inbetriebnahme) | Einstellungen der Arduino IDE, Flashen, erster Test am PC |
 | [Profile](Profile) | Profile, Kacheln, Aktionen, Tastennamen, JSON-Format |
+| [Icons und Auto-Profilwechsel](Auto-Profilwechsel) | Icons auf Kacheln, Helfer für den automatischen Profilwechsel |
 | [USB und CDC](USB-und-CDC) | wie sich das Board am PC anmeldet, COM-Befehle |
 | [Diagnose und Fehlersuche](Diagnose-und-Fehlersuche) | PC erkennt nichts, Tasten reagieren nicht, Speicher |
 | [Entwicklung](Entwicklung) | Projektstruktur, PicoPixel-Export, Partitionen, Release-Ablauf |
@@ -28,6 +29,7 @@ DeckPad is a **Stream-Deck-style touch pad** on the Waveshare ESP32-S3-Touch-LCD
 | [Hardware](Hardware) | board, the two USB ports, USB/CAN switch, storage |
 | [Getting started](Inbetriebnahme) | Arduino IDE settings, flashing, first test on the PC |
 | [Profiles](Profile) | profiles, tiles, actions, key names, JSON format |
+| [Icons and auto switch](Auto-Profilwechsel) | icons on tiles, helper for the automatic profile switch |
 | [USB and CDC](USB-und-CDC) | how the board enumerates on the PC, COM commands |
 | [Troubleshooting](Diagnose-und-Fehlersuche) | PC detects nothing, keys do not react, memory |
 | [Development](Entwicklung) | project structure, PicoPixel export, partitions, release routine |
