@@ -20,10 +20,17 @@ Zeilenbasiert, Abschluss mit Enter (`\n` oder `\r\n`), Groß-/Kleinschreibung eg
 | Befehl | Antwort |
 |---|---|
 | `PING` | `PONG` |
+| `VER` | `DECKPAD <Version>` |
+| `LIST` | eine JSON-Zeile mit allen Profilen und dem aktiven |
+| `GET <id>` | das Profil als eine JSON-Zeile |
+| `PUT <id> <json>` | Profil anlegen/überschreiben → `OK` oder `ERR <Grund>` |
+| `DEL <id>` | Profil löschen (das letzte bleibt) → `OK` / `ERR …` |
+| `USE <id>` | Profil auf dem Gerät aktivieren → `OK` / `ERR …` |
+| `TIME <Unix-Sekunden UTC>` | Uhrzeit setzen → `OK` |
 | `STATUS` | eine Zeile: Version, Laufzeit, Speicher, Flush-Zeiten |
-| `LOG` | die letzten 64 Ereignisse |
+| `LOG` | die letzten 64 Ereignisse, eingerahmt von `--- LOG Anfang ---` / `--- LOG Ende ---` |
 
-Andere Eingaben beantwortet das Gerät nicht. Weitere Befehle (Zeit setzen, Profile lesen und schreiben, aktives Programm melden) kommen mit dem nächsten Schritt; die Befehlstabelle steht in `src/usb/usb_cdc.cpp`.
+Andere Eingaben beantwortet das Gerät nicht. Weitere Befehle werden in `src/app/host_commands.cpp` mit `usbCdcRegister()` angemeldet.
 
 Das Gerät schickt von sich aus nur bei Kacheln vom Typ `host` etwas: `ACTION <spec>`.
 
@@ -48,10 +55,17 @@ Line based, terminated with Enter (`\n` or `\r\n`), case-insensitive, baud rate 
 | Command | Reply |
 |---|---|
 | `PING` | `PONG` |
+| `VER` | `DECKPAD <version>` |
+| `LIST` | one JSON line with all profiles and the active one |
+| `GET <id>` | the profile as one JSON line |
+| `PUT <id> <json>` | create/overwrite a profile → `OK` or `ERR <reason>` |
+| `DEL <id>` | delete a profile (the last one stays) → `OK` / `ERR …` |
+| `USE <id>` | activate a profile on the device → `OK` / `ERR …` |
+| `TIME <unix seconds UTC>` | set the time → `OK` |
 | `STATUS` | one line: version, uptime, memory, flush times |
-| `LOG` | the last 64 events |
+| `LOG` | the last 64 events, framed by `--- LOG Anfang ---` / `--- LOG Ende ---` |
 
-Other input is not answered. More commands (set time, read and write profiles, report active program) come with the next step; the command table is in `src/usb/usb_cdc.cpp`.
+Other input is not answered. More commands are registered in `src/app/host_commands.cpp` with `usbCdcRegister()`.
 
 The device only sends on its own for tiles of type `host`: `ACTION <spec>`.
 

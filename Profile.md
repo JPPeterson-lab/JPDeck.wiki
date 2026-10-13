@@ -42,6 +42,7 @@ Ein **Profil** gehört zu einem Programm und enthält **eigene Tasten** und **ei
 | `media` | `vol_up` `vol_down` `mute` `play_pause` `next` `prev` `stop` `calculator` `browser` `mail` | Medien-/Consumer-Taste |
 | `keys` | `ctrl+shift+m`, `alt+f4`, `win+d` … | Tastenkombination |
 | `text` | beliebig (bis 95 Zeichen) | wird getippt, deutsches Layout |
+| `run` | `notepad`, `C:\Pfad\x.exe`, `https://…` | startet Programm/Datei/Link (Win+R, Text, Enter) |
 | `host` | frei | geht als `ACTION <spec>` über die COM-Schnittstelle an ein PC-Programm |
 
 **Tastennamen für `keys`:** Modifier `ctrl shift alt win altgr` (rechte Seite: `rctrl rshift rwin`); Buchstaben `a`–`z`, Ziffern `0`–`9`, `f1`–`f24`, `enter esc tab space backspace delete insert home end pageup pagedown up down left right printscreen scrolllock pause capslock`. Die Codes sind **physische Tasten** der US-Belegung: `ctrl+shift+m` ist unabhängig vom Windows-Layout dieselbe Taste. Eine ungültige Aktion wird beim Laden zu `none`.
@@ -50,7 +51,16 @@ Ein **Profil** gehört zu einem Programm und enthält **eigene Tasten** und **ei
 **Roller** in den Einstellungen oder **Pfeil-Tasten** auf dem Deck. Beim Wechsel werden Theme, Helligkeit und Raster des Profils übernommen. Verstellte Helligkeit oder ein gewechseltes Theme speichert das Gerät im aktiven Profil.
 
 ### Profile erstellen
-Beim ersten Start entstehen **Standard** und **Bambu Studio** als Beispiele. Das Bearbeiten und Übertragen vom PC über die COM-Schnittstelle ist der nächste Entwicklungsschritt.
+Beim ersten Start entstehen **Standard** und **Bambu Studio** als Beispiele. Neue Profile entstehen am PC im **DeckPad Editor** (`tools/editor/deckpad-editor.html`, Chrome oder Edge unter Windows):
+
+1. Datei auf den PC kopieren und öffnen, **Mit DeckPad verbinden** (USB-Port des Boards, COM-Port darf nirgends sonst offen sein).
+2. **Neu** oder **Kopie**, Name eintragen, Raster/Design/Helligkeit wählen.
+3. Eine **Kachel anklicken**: Beschriftung, **Farbe** (Farbwähler oder Palette), **Aktion**. Die Schnellauswahl füllt gängige Tasten vor.
+4. **Auf DeckPad speichern**: das Gerät übernimmt das Profil sofort. **Auf dem Gerät aktivieren** schaltet es um.
+
+Tastenkombination: Modifier ankreuzen, Taste per Tastendruck aufnehmen oder aus der Liste wählen. **Programm starten:** Typ „Programm, Datei oder Link starten“, z. B. `notepad`, `calc`, `C:\Pfad\programm.exe` oder `https://…`; das Gerät drückt Win+R, tippt den Text und bestätigt mit Enter.
+
+Der Editor lässt sich ohne Gerät mit **Demo ohne Gerät** ausprobieren und sichert Profile auch als Datei.
 
 ---
 
@@ -80,6 +90,7 @@ See the example above.
 | `media` | `vol_up` `vol_down` `mute` `play_pause` `next` `prev` `stop` `calculator` `browser` `mail` | media / consumer key |
 | `keys` | `ctrl+shift+m`, `alt+f4`, `win+d` … | key combination |
 | `text` | anything (up to 95 characters) | typed out, German layout |
+| `run` | `notepad`, `C:\path\x.exe`, `https://…` | starts a program/file/link (Win+R, text, Enter) |
 | `host` | free | sent as `ACTION <spec>` over the COM port to a PC program |
 
 **Key names for `keys`:** modifiers `ctrl shift alt win altgr` (right side: `rctrl rshift rwin`); letters `a`–`z`, digits `0`–`9`, `f1`–`f24`, `enter esc tab space backspace delete insert home end pageup pagedown up down left right printscreen scrolllock pause capslock`. The codes are **physical keys** of the US layout: `ctrl+shift+m` is the same key regardless of the Windows layout. An invalid action becomes `none` on load.
@@ -88,4 +99,13 @@ See the example above.
 **Roller** in the settings or **arrow keys** on the deck. A switch applies the profile's theme, brightness and grid. Changed brightness or theme is saved to the active profile.
 
 ### Creating profiles
-On first start **Standard** and **Bambu Studio** are created as examples. Editing and transferring from the PC over the COM port is the next development step.
+On first start **Standard** and **Bambu Studio** are created as examples. New profiles are created on the PC in the **DeckPad Editor** (`tools/editor/deckpad-editor.html`, Chrome or Edge on Windows):
+
+1. Copy the file to the PC and open it, **Mit DeckPad verbinden** (the board's USB port; the COM port must not be open elsewhere).
+2. **Neu** (new) or **Kopie** (copy), enter a name, choose grid/theme/brightness.
+3. **Click a tile**: label, **colour** (picker or palette), **action**. The quick-pick fills in common keys.
+4. **Auf DeckPad speichern** (save): the device applies the profile immediately. **Auf dem Gerät aktivieren** switches to it.
+
+Key combination: tick the modifiers, capture the key by pressing it or pick it from the list. **Start a program:** type "Programm, Datei oder Link starten", e.g. `notepad`, `calc`, `C:\path\program.exe` or `https://…`; the device presses Win+R, types the text and confirms with Enter.
+
+The editor can be tried without a device via **Demo ohne Gerät** and also backs up profiles as files.
