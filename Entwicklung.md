@@ -25,7 +25,10 @@ Regel: `usb/` kennt keine Kacheln; `deck_ui.cpp` kennt kein USB.
 ### PicoPixel
 Export nach `src/ui/`, danach `./tools/deploy_ui.sh`. Das Skript patcht den Export für die Arduino-IDE und prüft, dass alle vom Code benutzten Objekte noch da sind (u. a. `containergrid`, `rollerprofile`, `labellightchangevalue`, `buttoncalc`, `buttonclock`). Die Kacheln selbst entstehen im Code in `containergrid`; dort in PicoPixel nichts hineinsetzen.
 
-### Bauen mit arduino-cli
+### Bauen mit ESP-IDF (Hauptweg, für Erfahrene)
+ESP-IDF 5.5.x unter `~/esp/esp-idf-v5.5.5`, dann `cd platforms/idf && bash build.sh flash <UART-Port>`. Release für den Web-Installer: `bash tools/prepare_release.sh` (baut, führt das Image zusammen und schreibt `docs/manifest.json`), danach committen und pushen. Beim Flashen darf der native USB-Port nicht an einem anderen Rechner hängen. Der Arduino-IDE-Build wird mittelfristig aufgegeben.
+
+### Bauen mit arduino-cli (Notlösung)
 ```bash
 arduino-cli compile --fqbn "esp32:esp32:esp32s3:PSRAM=opi,FlashSize=16M,FlashMode=qio,PartitionScheme=custom,USBMode=default,CDCOnBoot=default" .
 ```
@@ -63,7 +66,10 @@ Rule: `usb/` knows nothing about tiles; `deck_ui.cpp` knows nothing about USB.
 ### PicoPixel
 Export to `src/ui/`, then `./tools/deploy_ui.sh`. The script patches the export for the Arduino IDE and checks that all objects used by the code are still there (among others `containergrid`, `rollerprofile`, `labellightchangevalue`, `buttoncalc`, `buttonclock`). The tiles themselves are created in code inside `containergrid`; do not put anything into it in PicoPixel.
 
-### Building with arduino-cli
+### Building with ESP-IDF (main path, for experienced users)
+ESP-IDF 5.5.x in `~/esp/esp-idf-v5.5.5`, then `cd platforms/idf && bash build.sh flash <UART port>`. Release for the web installer: `bash tools/prepare_release.sh` (builds, merges the image and writes `docs/manifest.json`), then commit and push. While flashing the native USB port must not be connected to another computer. The Arduino IDE build will be dropped in the medium term.
+
+### Building with arduino-cli (fallback)
 See the command above. After changing `build_opt.h`, empty the build folder, otherwise old library objects stay in the cache.
 
 ### Adding an action

@@ -11,7 +11,7 @@ DeckPad ist ein **Stream-Deck-artiges Touch-Pad** auf dem Waveshare ESP32-S3-Tou
 | Seite | Inhalt |
 |---|---|
 | [Hardware](Hardware) | Board, die zwei USB-Buchsen, USB/CAN-Umschaltung, Speicher |
-| [Inbetriebnahme](Inbetriebnahme) | Einstellungen der Arduino IDE, Flashen, erster Test am PC |
+| [Inbetriebnahme](Inbetriebnahme) | Web-Installer, erster Test am PC, Arduino-IDE-Notlösung |
 | [Profile](Profile) | Profile, Kacheln, Aktionen, Tastennamen, JSON-Format |
 | [Icons und Auto-Profilwechsel](Auto-Profilwechsel) | Icons auf Kacheln, Helfer für den automatischen Profilwechsel |
 | [USB und CDC](USB-und-CDC) | wie sich das Board am PC anmeldet, COM-Befehle |
@@ -27,7 +27,7 @@ DeckPad is a **Stream-Deck-style touch pad** on the Waveshare ESP32-S3-Touch-LCD
 | Page | Content |
 |---|---|
 | [Hardware](Hardware) | board, the two USB ports, USB/CAN switch, storage |
-| [Getting started](Inbetriebnahme) | Arduino IDE settings, flashing, first test on the PC |
+| [Getting started](Inbetriebnahme) | web installer, first test on the PC, Arduino IDE fallback |
 | [Profiles](Profile) | profiles, tiles, actions, key names, JSON format |
 | [Icons and auto switch](Auto-Profilwechsel) | icons on tiles, helper for the automatic profile switch |
 | [USB and CDC](USB-und-CDC) | how the board enumerates on the PC, COM commands |

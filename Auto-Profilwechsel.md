@@ -7,7 +7,7 @@
 ## Deutsch
 
 ### Icons
-Im [Editor](https://jppeterson-lab.github.io/DeckPad/) bei einer Kachel **Symbol wählen** (Emoji) oder **Bild laden …** (PNG, JPG, SVG). Der Editor rechnet das Bild auf 32–80 px um (RGB565 mit Transparenz) und lädt es beim Speichern ins Gerät (`/icons/<id>.bin`, bis 96 × 96 px). Icons gelten für alle Profile; im Profil steht nur die Icon-ID (`"icon": "e1f50a-48"`). Mit Text darunter besser 48 px oder kleiner. Die Bilder liegen zur Anzeige im PSRAM; viele große Icons belasten die gleiche Bandbreite wie das Display.
+Im [Editor](https://jppeterson-lab.github.io/DeckPad/editor.html) bei einer Kachel **Symbol wählen** (Emoji) oder **Bild laden …** (PNG, JPG, SVG). Der Editor rechnet das Bild auf 32–80 px um (RGB565 mit Transparenz) und lädt es beim Speichern ins Gerät (`/icons/<id>.bin`, bis 96 × 96 px). Icons gelten für alle Profile; im Profil steht nur die Icon-ID (`"icon": "e1f50a-48"`). Mit Text darunter besser 48 px oder kleiner. Die Bilder liegen zur Anzeige im PSRAM; viele große Icons belasten die gleiche Bandbreite wie das Display.
 
 ### Automatischer Profilwechsel
 Einschalten unter **Einstellungen → Automatischer Profilwechsel** (Standard: aus; das Gerät merkt sich die Einstellung).
@@ -33,7 +33,7 @@ Zweiter Schalter: **Einstellungen → Tasten am PC ausführen** (Standard: aus).
 ## English
 
 ### Icons
-In the [editor](https://jppeterson-lab.github.io/DeckPad/) choose **Symbol wählen** (emoji) or **Bild laden …** (PNG, JPG, SVG) for a tile. The editor converts the image to 32–80 px (RGB565 with transparency) and uploads it on save (`/icons/<id>.bin`, up to 96 × 96 px). Icons are shared by all profiles; the profile only stores the icon id (`"icon": "e1f50a-48"`). With text underneath prefer 48 px or smaller. Images live in PSRAM while displayed; many large icons load the same bandwidth as the display.
+In the [editor](https://jppeterson-lab.github.io/DeckPad/editor.html) choose **Symbol wählen** (emoji) or **Bild laden …** (PNG, JPG, SVG) for a tile. The editor converts the image to 32–80 px (RGB565 with transparency) and uploads it on save (`/icons/<id>.bin`, up to 96 × 96 px). Icons are shared by all profiles; the profile only stores the icon id (`"icon": "e1f50a-48"`). With text underneath prefer 48 px or smaller. Images live in PSRAM while displayed; many large icons load the same bandwidth as the display.
 
 ### Automatic profile switch
 Enable it under **settings → Automatischer Profilwechsel** (default: off; the device remembers it).
