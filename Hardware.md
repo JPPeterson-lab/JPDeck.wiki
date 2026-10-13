@@ -22,7 +22,7 @@ Beide Buchsen können gleichzeitig am PC hängen. Das Board wird über die jewei
 ### USB und CAN teilen sich GPIO19/20
 Auf dem Board hängen USB und der CAN-Transceiver an denselben Pins. **IO5 des IO-Expanders** schaltet um (Header `io_extension.h`: `0` = USB, `1` = CAN). Die RGB-Panel-Pins überschneiden sich nicht mit GPIO19/20.
 
-Der Expander-Treiber merkt sich alle Ausgänge und schreibt sie bei jedem Zugriff komplett. Wird IO5 nie gesetzt, ist er nach dem Start `1` (CAN) und der native USB-Port bleibt tot. Das DeckPad setzt IO5 deshalb in `usbDeviceInit()` auf `DECK_USB_SELECT_LEVEL` (`src/app/app_config.h`). **Folge: CAN ist im DeckPad nicht nutzbar.** Die Polarität ist am Gerät noch nicht bestätigt; erkennt der PC nichts, den Wert auf `1` stellen.
+Der Expander-Treiber merkt sich alle Ausgänge und schreibt sie bei jedem Zugriff komplett. Wird IO5 nie gesetzt, ist er nach dem Start `1` (CAN) und der native USB-Port bleibt tot. Das DeckPad setzt IO5 deshalb in `usbDeviceInit()` auf `DECK_USB_SELECT_LEVEL` (`src/app/app_config.h`). **Folge: CAN ist im DeckPad nicht nutzbar.** Die Polarität bestätigt die Waveshare-Dokumentation: EXIO5 low = USB-Modus.
 
 ### Speicher
 
@@ -54,7 +54,7 @@ Both ports can be connected to the PC at the same time.
 ### USB and CAN share GPIO19/20
 On the board USB and the CAN transceiver sit on the same pins. **IO5 of the IO expander** switches them (header `io_extension.h`: `0` = USB, `1` = CAN). The RGB panel pins do not overlap with GPIO19/20.
 
-The expander driver remembers all outputs and rewrites them completely on every access. If IO5 is never set it is `1` (CAN) after start-up and the native USB port stays dead. The DeckPad therefore sets IO5 in `usbDeviceInit()` to `DECK_USB_SELECT_LEVEL` (`src/app/app_config.h`). **Consequence: CAN cannot be used with the DeckPad.** The polarity is not yet confirmed on the device; if the PC detects nothing, set the value to `1`.
+The expander driver remembers all outputs and rewrites them completely on every access. If IO5 is never set it is `1` (CAN) after start-up and the native USB port stays dead. The DeckPad therefore sets IO5 in `usbDeviceInit()` to `DECK_USB_SELECT_LEVEL` (`src/app/app_config.h`). **Consequence: CAN cannot be used with the DeckPad.** The polarity is confirmed by the Waveshare documentation: EXIO5 low = USB mode.
 
 ### Storage
 
