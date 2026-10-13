@@ -23,7 +23,12 @@ Einschalten unter **Einstellungen → Automatischer Profilwechsel** (Standard: a
 
 **Fehlersuche:** Der Helfer zeigt (im sichtbaren Start mit `powershell -ExecutionPolicy Bypass -File deckpad-helper.ps1`) „Verbunden mit DeckPad an COMx“. Zeigt das DeckPad „kein Helfer erkannt“: läuft der Helfer, ist der Editor getrennt, ist das Kabel am USB-Port?
 
+### Tasten am PC ausführen (ohne USB-Tastatur)
+Zweiter Schalter: **Einstellungen → Tasten am PC ausführen** (Standard: aus). Das Board schickt jede Aktion als `DO <typ> <angabe>` (Typen `media`, `keys`, `text`, `run`) über den COM-Port; der Helfer führt sie aus (`SendInput`, `Start-Process`). Ohne laufenden Helfer passiert nichts (das Display zeigt den Helferstatus, das Log „PC-Helfer nicht erkannt“). Nützlich für Boards, die keine USB-Tastatur sein können (z. B. ESP32-P4), und als Ausweichweg. Der Helfer führt alles aus, was das angeschlossene DeckPad schickt: nur selbst eingesteckte Geräte verwenden. Tastenkürzel: Buchstaben und Ziffern folgen dem Layout des PCs (`DECK_KEY_LAYOUT`).
+
 ---
+
+## English---
 
 ## English
 
@@ -43,3 +48,6 @@ Enable it under **settings → Automatischer Profilwechsel** (default: off; the 
 **COM port:** it can belong to one program only. The helper releases it while a window with "DeckPad Editor" in the title is in the foreground. If the editor stays connected, use **Trennen**.
 
 **Troubleshooting:** the helper prints "Verbunden mit DeckPad an COMx" (visible start with `powershell -ExecutionPolicy Bypass -File deckpad-helper.ps1`). If the DeckPad shows "kein Helfer erkannt": is the helper running, is the editor disconnected, is the cable in the USB port?
+
+### Run keys on the PC (without a USB keyboard)
+Second switch: **settings → Tasten am PC ausführen** (default: off). The board sends every action as `DO <type> <spec>` (types `media`, `keys`, `text`, `run`) over the COM port; the helper performs it (`SendInput`, `Start-Process`). Without a running helper nothing happens (the display shows the helper status, the log says "PC-Helfer nicht erkannt"). Useful for boards that cannot be a USB keyboard (e.g. ESP32-P4) and as a fallback. The helper executes everything the connected DeckPad sends: only use devices you plugged in yourself. Shortcuts: letters and digits follow the PC's layout (`DECK_KEY_LAYOUT`).

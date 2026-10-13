@@ -45,7 +45,7 @@ Ein **Profil** gehört zu einem Programm und enthält **eigene Tasten** und **ei
 | `run` | `notepad`, `C:\Pfad\x.exe`, `https://…` | startet Programm/Datei/Link (Win+R, Text, Enter) |
 | `host` | frei | geht als `ACTION <spec>` über die COM-Schnittstelle an ein PC-Programm |
 
-**Tastennamen für `keys`:** Modifier `ctrl shift alt win altgr` (rechte Seite: `rctrl rshift rwin`); Buchstaben `a`–`z`, Ziffern `0`–`9`, `f1`–`f24`, `enter esc tab space backspace delete insert home end pageup pagedown up down left right printscreen scrolllock pause capslock`. Die Codes sind **physische Tasten** der US-Belegung: `ctrl+shift+m` ist unabhängig vom Windows-Layout dieselbe Taste. Eine ungültige Aktion wird beim Laden zu `none`.
+**Tastennamen für `keys`:** Modifier `ctrl shift alt win altgr` (rechte Seite: `rctrl rshift rwin`); Buchstaben `a`–`z`, Ziffern `0`–`9`, `f1`–`f24`, `enter esc tab space backspace delete insert home end pageup pagedown up down left right printscreen scrolllock pause capslock`. Buchstaben und Ziffern folgen dem **Tastaturlayout des PCs** (`DECK_KEY_LAYOUT` in `app_config.h`, Standard Deutsch): `ctrl+z` ist die Taste mit dem Z. Sonderzeichen wie `!` oder `ß` werden nicht als Kürzel-Taste unterstützt; dafür gibt es `text`. Eine ungültige Aktion wird beim Laden zu `none`.
 
 ### Profile wechseln
 **Roller** in den Einstellungen oder **Pfeil-Tasten** auf dem Deck. Beim Wechsel werden Theme, Helligkeit und Raster des Profils übernommen. Verstellte Helligkeit oder ein gewechseltes Theme speichert das Gerät im aktiven Profil.
@@ -93,7 +93,7 @@ See the example above.
 | `run` | `notepad`, `C:\path\x.exe`, `https://…` | starts a program/file/link (Win+R, text, Enter) |
 | `host` | free | sent as `ACTION <spec>` over the COM port to a PC program |
 
-**Key names for `keys`:** modifiers `ctrl shift alt win altgr` (right side: `rctrl rshift rwin`); letters `a`–`z`, digits `0`–`9`, `f1`–`f24`, `enter esc tab space backspace delete insert home end pageup pagedown up down left right printscreen scrolllock pause capslock`. The codes are **physical keys** of the US layout: `ctrl+shift+m` is the same key regardless of the Windows layout. An invalid action becomes `none` on load.
+**Key names for `keys`:** modifiers `ctrl shift alt win altgr` (right side: `rctrl rshift rwin`); letters `a`–`z`, digits `0`–`9`, `f1`–`f24`, `enter esc tab space backspace delete insert home end pageup pagedown up down left right printscreen scrolllock pause capslock`. Letters and digits follow the **PC's keyboard layout** (`DECK_KEY_LAYOUT` in `app_config.h`, default German): `ctrl+z` is the key labelled Z. Special characters such as `!` or `ß` are not supported as shortcut keys; use `text` for them. An invalid action becomes `none` on load.
 
 ### Switching profiles
 **Roller** in the settings or **arrow keys** on the deck. A switch applies the profile's theme, brightness and grid. Changed brightness or theme is saved to the active profile.

@@ -27,6 +27,7 @@ Zeilenbasiert, Abschluss mit Enter (`\n` oder `\r\n`), Groß-/Kleinschreibung eg
 | `DEL <id>` | Profil löschen (das letzte bleibt) → `OK` / `ERR …` |
 | `USE <id>` | Profil auf dem Gerät aktivieren → `OK` / `ERR …` |
 | `TIME <Unix-Sekunden UTC>` | Uhrzeit setzen → `OK` |
+| `DO <typ> <angabe>` (Gerät → PC) | im Modus „Tasten am PC ausführen“: Aktion für den Helfer |
 | `ACTIVE <programm.exe>` | Vordergrundprogramm melden (PC-Helfer) → `OK` / `OK aus` |
 | `ICONBEGIN <id> <w> <h>` / `ICONDATA <base64>` / `ICONEND` | Icon hochladen (je `OK`/`ERR …`) |
 | `ICONLIST` / `ICONGET <id>` / `ICONDEL <id>` | Icons auflisten, lesen (`ICON <w> <h> <base64>`), löschen |
@@ -65,6 +66,7 @@ Line based, terminated with Enter (`\n` or `\r\n`), case-insensitive, baud rate 
 | `DEL <id>` | delete a profile (the last one stays) → `OK` / `ERR …` |
 | `USE <id>` | activate a profile on the device → `OK` / `ERR …` |
 | `TIME <unix seconds UTC>` | set the time → `OK` |
+| `DO <type> <spec>` (device → PC) | in "run keys on the PC" mode: action for the helper |
 | `ACTIVE <program.exe>` | report foreground program (PC helper) → `OK` / `OK aus` |
 | `ICONBEGIN <id> <w> <h>` / `ICONDATA <base64>` / `ICONEND` | upload an icon (each `OK`/`ERR …`) |
 | `ICONLIST` / `ICONGET <id>` / `ICONDEL <id>` | list, read (`ICON <w> <h> <base64>`), delete icons |
