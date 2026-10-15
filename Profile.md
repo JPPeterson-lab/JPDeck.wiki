@@ -6,7 +6,7 @@
 
 ## Deutsch
 
-Ein **Profil** gehört zu einem Programm und enthält **eigene Tasten** und **eigene Einstellungen** (Theme hell/dunkel, Helligkeit, Rastergröße). Jedes Profil ist eine Datei `/profiles/<id>.json` auf der Datenpartition. Die ID besteht nur aus `a-z 0-9 - _`.
+Ein **Profil** gehört zu einem Programm und enthält **eigene Tasten** (frei im Raster angeordnet) und die Rastergröße. **Design (hell/dunkel) und Helligkeit** gelten für das ganze Gerät und stehen nicht im Profil. Jedes Profil ist eine Datei `/profiles/<id>.json` auf der Datenpartition. Die ID besteht nur aus `a-z 0-9 - _`.
 
 ### JSON-Format
 
@@ -16,9 +16,8 @@ Ein **Profil** gehört zu einem Programm und enthält **eigene Tasten** und **ei
   "name": "Bambu Studio",
   "exe": "bambu-studio.exe",
   "cols": 5, "rows": 3,
-  "settings": { "theme": "dark", "brightness": 70 },
   "tiles": [
-    { "label": "Speichern", "color": "#27ae60", "type": "keys", "spec": "ctrl+s" }
+    { "slot": 0, "label": "Speichern", "color": "#27ae60", "type": "keys", "spec": "ctrl+s" }
   ]
 }
 ```
@@ -28,9 +27,7 @@ Ein **Profil** gehört zu einem Programm und enthält **eigene Tasten** und **ei
 | `name` | Anzeigename (Roller, Kopfzeile) |
 | `exe` | Programmname für den späteren automatischen Wechsel; derzeit nur gespeichert |
 | `cols`, `rows` | Raster, 1–6 Spalten, 1–4 Zeilen (Standard 5 × 3) |
-| `settings.theme` | `light` oder `dark` |
-| `settings.brightness` | 3–100 |
-| `tiles` | zeilenweise von links oben; fehlende Plätze bleiben als dezente leere Fläche stehen |
+| `tiles` | die Kacheln; jede hat einen `slot` (Platz im Raster, 0 = links oben, zeilenweise). Freie Plätze bleiben als dezente leere Fläche stehen; ohne `slot` (ältere Profile) gilt die Reihenfolge |
 | `tiles[].label` | Text, `\n` für eine zweite Zeile (Umlaute und ß gehen) |
 | `tiles[].color` | `#RRGGBB` |
 
@@ -48,14 +45,14 @@ Ein **Profil** gehört zu einem Programm und enthält **eigene Tasten** und **ei
 **Tastennamen für `keys`:** Modifier `ctrl shift alt win altgr` (rechte Seite: `rctrl rshift rwin`); Buchstaben `a`–`z`, Ziffern `0`–`9`, `f1`–`f24`, `enter esc tab space backspace delete insert home end pageup pagedown up down left right printscreen scrolllock pause capslock`. Buchstaben und Ziffern folgen dem **Tastaturlayout des PCs** (`DECK_KEY_LAYOUT` in `app_config.h`, Standard Deutsch): `ctrl+z` ist die Taste mit dem Z. Sonderzeichen wie `!` oder `ß` werden nicht als Kürzel-Taste unterstützt; dafür gibt es `text`. Eine ungültige Aktion wird beim Laden zu `none`.
 
 ### Profile wechseln
-**Roller** in den Einstellungen oder **Pfeil-Tasten** auf dem Deck. Beim Wechsel werden Theme, Helligkeit und Raster des Profils übernommen. Verstellte Helligkeit oder ein gewechseltes Theme speichert das Gerät im aktiven Profil.
+**Roller** in den Einstellungen oder **Pfeil-Tasten** auf dem Deck. Beim Wechsel werden Tasten und Raster des Profils übernommen. Design und Helligkeit bleiben, wie sie sind (geräteweit).
 
 ### Profile erstellen
 Beim ersten Start entstehen **Standard** und **Bambu Studio** als Beispiele. Neue Profile entstehen am PC im **DeckPad Editor** (`tools/editor/deckpad-editor.html`, Chrome oder Edge unter Windows):
 
 1. <https://jppeterson-lab.github.io/DeckPad/editor.html> in Chrome oder Edge öffnen (oder `tools/editor/deckpad-editor.html` als Datei), **Mit DeckPad verbinden** (USB-Port des Boards, COM-Port darf nirgends sonst offen sein).
-2. **Neu** oder **Kopie**, Name eintragen, Raster/Design/Helligkeit wählen.
-3. Eine **Kachel anklicken**: Beschriftung, **Farbe** (Farbwähler oder Palette), **Aktion**. Die Schnellauswahl füllt gängige Tasten vor.
+2. **Neu** oder **Kopie**, Name eintragen, Raster wählen.
+3. Eine **Kachel anklicken**: Beschriftung, **Farbe** (Farbwähler oder Palette), **Aktion**. Die Schnellauswahl füllt gängige Tasten vor. Kacheln lassen sich **ziehen**: auf einen leeren Platz verschiebt, auf eine belegte Kachel tauscht beide.
 4. **Auf DeckPad speichern**: das Gerät übernimmt das Profil sofort. **Auf dem Gerät aktivieren** schaltet es um.
 
 Tastenkombination: Modifier ankreuzen, Taste per Tastendruck aufnehmen oder aus der Liste wählen. **Programm starten:** Typ „Programm, Datei oder Link starten“, z. B. `notepad`, `calc`, `C:\Pfad\programm.exe` oder `https://…`; das Gerät drückt Win+R, tippt den Text und bestätigt mit Enter.
@@ -66,7 +63,7 @@ Der Editor lässt sich ohne Gerät mit **Demo ohne Gerät** ausprobieren und sic
 
 ## English
 
-A **profile** belongs to a program and holds **its own keys** and **its own settings** (theme light/dark, brightness, grid size). Each profile is a file `/profiles/<id>.json` on the data partition. The id may only contain `a-z 0-9 - _`.
+A **profile** belongs to a program and holds **its own keys** (arranged freely in the grid) and the grid size. **Theme (light/dark) and brightness** apply to the whole device and are not stored in the profile. Each profile is a file `/profiles/<id>.json` on the data partition. The id may only contain `a-z 0-9 - _`.
 
 ### JSON format
 See the example above.
@@ -76,9 +73,7 @@ See the example above.
 | `name` | display name (roller, header) |
 | `exe` | program name for the later automatic switch; currently only stored |
 | `cols`, `rows` | grid, 1–6 columns, 1–4 rows (default 5 × 3) |
-| `settings.theme` | `light` or `dark` |
-| `settings.brightness` | 3–100 |
-| `tiles` | row by row from the top left; missing slots stay as a faint empty area |
+| `tiles` | the tiles; each has a `slot` (position in the grid, 0 = top left, row by row). Free slots stay as a faint empty area; without `slot` (older profiles) the order applies |
 | `tiles[].label` | text, `\n` for a second line (umlauts and ß work) |
 | `tiles[].color` | `#RRGGBB` |
 
@@ -96,14 +91,14 @@ See the example above.
 **Key names for `keys`:** modifiers `ctrl shift alt win altgr` (right side: `rctrl rshift rwin`); letters `a`–`z`, digits `0`–`9`, `f1`–`f24`, `enter esc tab space backspace delete insert home end pageup pagedown up down left right printscreen scrolllock pause capslock`. Letters and digits follow the **PC's keyboard layout** (`DECK_KEY_LAYOUT` in `app_config.h`, default German): `ctrl+z` is the key labelled Z. Special characters such as `!` or `ß` are not supported as shortcut keys; use `text` for them. An invalid action becomes `none` on load.
 
 ### Switching profiles
-**Roller** in the settings or **arrow keys** on the deck. A switch applies the profile's theme, brightness and grid. Changed brightness or theme is saved to the active profile.
+**Roller** in the settings or **arrow keys** on the deck. A switch applies the profile's tiles and grid. Theme and brightness stay as they are (device-wide).
 
 ### Creating profiles
 On first start **Standard** and **Bambu Studio** are created as examples. New profiles are created on the PC in the **DeckPad Editor** (`tools/editor/deckpad-editor.html`, Chrome or Edge on Windows):
 
 1. Open <https://jppeterson-lab.github.io/DeckPad/editor.html> in Chrome or Edge (or `tools/editor/deckpad-editor.html` as a file), **Mit DeckPad verbinden** (the board's USB port; the COM port must not be open elsewhere).
-2. **Neu** (new) or **Kopie** (copy), enter a name, choose grid/theme/brightness.
-3. **Click a tile**: label, **colour** (picker or palette), **action**. The quick-pick fills in common keys.
+2. **Neu** (new) or **Kopie** (copy), enter a name, choose the grid.
+3. **Click a tile**: label, **colour** (picker or palette), **action**. The quick-pick fills in common keys. Tiles can be **dragged**: dropping on an empty slot moves, dropping on an occupied tile swaps both.
 4. **Auf DeckPad speichern** (save): the device applies the profile immediately. **Auf dem Gerät aktivieren** switches to it.
 
 Key combination: tick the modifiers, capture the key by pressing it or pick it from the list. **Start a program:** type "Programm, Datei oder Link starten", e.g. `notepad`, `calc`, `C:\path\program.exe` or `https://…`; the device presses Win+R, types the text and confirms with Enter.
