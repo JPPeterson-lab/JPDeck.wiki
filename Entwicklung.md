@@ -17,7 +17,7 @@
 | `src/app/` | `profiles.*` (Dateien), `deck_actions.*` (Aktionen), `deck_ui.*` (Kacheln, Einstellungen), `navigation.*`, `calculator.cpp`, `timer_screen.cpp`, `icons.*`, `host_commands.*`, `settings_extras.*` |
 | `src/ui/` | **PicoPixel-Export**, nicht von Hand ändern |
 | `CMakeLists.txt`, `sdkconfig.defaults`, `partitions.csv`, `conf/lv_conf.h` | Projekt, Konfiguration (flash-sicherer Display-Treiber, PSRAM 120 MHz), Partitionen, LVGL |
-| `build.sh`, `tools/` | Bauen/Flashen; `prepare_release.sh`, `deploy_ui.sh`, `deploy_editor.sh`, `bump_version.sh`, `editor/`, `helper/` |
+| `build.sh`, `tools/` | Bauen/Flashen; `prepare_release.sh`, `deploy_ui.sh`, `deploy_editor.sh`, `bump_version.sh`, `editor/`, `helper-app/` (Windows-Helfer in C#), `build_helper.sh` |
 | `docs/` | GitHub Pages: Web-Installer (`index.html`), Editor (`editor.html`), Helfer, Firmware-Image |
 
 Regel: `usb/` kennt keine Kacheln; `deck_ui.cpp` kennt kein USB.
@@ -52,7 +52,7 @@ In `src/app/host_commands.cpp` eine Funktion schreiben und mit `usbCdcRegister()
 | `src/app/` | `profiles.*` (files), `deck_actions.*` (actions), `deck_ui.*` (tiles, settings), `navigation.*`, `calculator.cpp`, `timer_screen.cpp`, `icons.*`, `host_commands.*`, `settings_extras.*` |
 | `src/ui/` | **PicoPixel export**, do not edit by hand |
 | `CMakeLists.txt`, `sdkconfig.defaults`, `partitions.csv`, `conf/lv_conf.h` | project, configuration (flash-safe display driver, PSRAM 120 MHz), partitions, LVGL |
-| `build.sh`, `tools/` | build/flash; `prepare_release.sh`, `deploy_ui.sh`, `deploy_editor.sh`, `bump_version.sh`, `editor/`, `helper/` |
+| `build.sh`, `tools/` | build/flash; `prepare_release.sh`, `deploy_ui.sh`, `deploy_editor.sh`, `bump_version.sh`, `editor/`, `helper-app/` (Windows-Helfer in C#), `build_helper.sh` |
 | `docs/` | GitHub Pages: web installer (`index.html`), editor (`editor.html`), helper, firmware image |
 
 Rule: `usb/` knows nothing about tiles; `deck_ui.cpp` knows nothing about USB.
