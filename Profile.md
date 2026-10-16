@@ -47,6 +47,8 @@ Ein **Profil** gehört zu einem Programm und enthält **eigene Tasten** (frei im
 ### Profile wechseln
 **Roller** in den Einstellungen oder **Pfeil-Tasten** auf dem Deck. Beim Wechsel werden Tasten und Raster des Profils übernommen. Design und Helligkeit bleiben, wie sie sind (geräteweit).
 
+**Schnelltasten** unter dem Raster (auf jeder Profilseite): **Standard** springt immer auf das Profil `standard`. **P1–P3** springen auf das Profil, das im Editor im Bereich **Schnellwahl am Gerät** zugewiesen wurde (gespeichert geräteweit in `config.json` als `quick`). Nicht belegte Tasten sind blass und tun nichts, das aktive Profil ist blau umrandet. Wird ein zugewiesenes Profil gelöscht, wird die Taste wieder frei.
+
 ### Profile erstellen
 Beim ersten Start entstehen **Standard** und **Bambu Studio** als Beispiele. Neue Profile entstehen am PC im **DeckPad Editor** (`tools/editor/deckpad-editor.html`, Chrome oder Edge unter Windows):
 
@@ -92,6 +94,8 @@ See the example above.
 
 ### Switching profiles
 **Roller** in the settings or **arrow keys** on the deck. A switch applies the profile's tiles and grid. Theme and brightness stay as they are (device-wide).
+
+**Quick keys** below the grid (on every profile page): **Standard** always jumps to the profile `standard`. **P1–P3** jump to the profile assigned in the editor under **Schnellwahl am Gerät** (stored device-wide in `config.json` as `quick`). Unassigned keys are dimmed and do nothing, the active profile has a blue outline. If an assigned profile is deleted, the key becomes free again.
 
 ### Creating profiles
 On first start **Standard** and **Bambu Studio** are created as examples. New profiles are created on the PC in the **DeckPad Editor** (`tools/editor/deckpad-editor.html`, Chrome or Edge on Windows):

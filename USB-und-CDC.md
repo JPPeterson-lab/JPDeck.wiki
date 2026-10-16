@@ -26,6 +26,7 @@ Zeilenbasiert, Abschluss mit Enter (`\n` oder `\r\n`), Groß-/Kleinschreibung eg
 | `PUT <id> <json>` | Profil anlegen/überschreiben → `OK` oder `ERR <Grund>` |
 | `DEL <id>` | Profil löschen (das letzte bleibt) → `OK` / `ERR …` |
 | `USE <id>` | Profil auf dem Gerät aktivieren → `OK` / `ERR …` |
+| `QUICK <id1> <id2> <id3>` | Tasten P1–P3 belegen (`-` = frei) → `OK`; `LIST` liefert die Belegung als `quick` |
 | `TIME <Unix-Sekunden UTC>` | Uhrzeit setzen → `OK` |
 | `DO <typ> <angabe>` (Gerät → PC) | im Modus „Tasten am PC ausführen“: Aktion für den Helfer |
 | `ACTIVE <programm.exe>` | Vordergrundprogramm melden (PC-Helfer) → `OK` / `OK aus` |
@@ -67,6 +68,7 @@ Line based, terminated with Enter (`\n` or `\r\n`), case-insensitive, baud rate 
 | `PUT <id> <json>` | create/overwrite a profile → `OK` or `ERR <reason>` |
 | `DEL <id>` | delete a profile (the last one stays) → `OK` / `ERR …` |
 | `USE <id>` | activate a profile on the device → `OK` / `ERR …` |
+| `QUICK <id1> <id2> <id3>` | assign keys P1–P3 (`-` = free) → `OK`; `LIST` returns the assignment as `quick` |
 | `TIME <unix seconds UTC>` | set the time → `OK` |
 | `DO <type> <spec>` (device → PC) | in "run keys on the PC" mode: action for the helper |
 | `ACTIVE <program.exe>` | report foreground program (PC helper) → `OK` / `OK aus` |
