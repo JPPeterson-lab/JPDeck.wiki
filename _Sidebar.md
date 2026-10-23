@@ -1,4 +1,4 @@
-**DeckPad**
+**JPDeck**
 
 * [Start / Home](Home)
 * [Hardware](Hardware)
@@ -9,4 +9,4 @@
 * [Diagnose / Troubleshooting](Diagnose-und-Fehlersuche)
 * [Entwicklung / Development](Entwicklung)
 
-[Repository](https://github.com/JPPeterson-lab/DeckPad) · [Changelog](https://github.com/JPPeterson-lab/DeckPad/blob/main/CHANGELOG.md) · [WetterCubePlus XL](https://github.com/JPPeterson-lab/WetterCubePlus-XL)
+[Repository](https://github.com/JPPeterson-lab/JPDeck) · [Changelog](https://github.com/JPPeterson-lab/JPDeck/blob/main/CHANGELOG.md) · [WetterCubePlus XL](https://github.com/JPPeterson-lab/WetterCubePlus-XL)

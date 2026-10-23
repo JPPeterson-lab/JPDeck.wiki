@@ -50,12 +50,12 @@ Ein **Profil** gehört zu einem Programm und enthält **eigene Tasten** (frei im
 **Schnelltasten** unter dem Raster (auf jeder Profilseite): **Standard** springt immer auf das Profil `standard`. **P1–P5** springen auf das Profil, das im Editor im Bereich **Schnellwahl am Gerät** zugewiesen wurde (gespeichert geräteweit in `config.json` als `quick`). Nicht belegte Tasten sind blass und tun nichts, das aktive Profil ist blau umrandet. Wird ein zugewiesenes Profil gelöscht, wird die Taste wieder frei.
 
 ### Profile erstellen
-Beim ersten Start entstehen **Standard** und **Bambu Studio** als Beispiele. Neue Profile entstehen am PC im **DeckPad Editor** (`tools/editor/deckpad-editor.html`, Chrome oder Edge unter Windows):
+Beim ersten Start entstehen **Standard** und **Bambu Studio** als Beispiele. Neue Profile entstehen am PC im **JPDeck Editor** (`tools/editor/jpdeck-editor.html`, Chrome oder Edge unter Windows):
 
-1. <https://jppeterson-lab.github.io/DeckPad/editor.html> in Chrome oder Edge öffnen (oder `tools/editor/deckpad-editor.html` als Datei), **Mit DeckPad verbinden** (USB-Port des Boards, COM-Port darf nirgends sonst offen sein).
+1. <https://jppeterson-lab.github.io/JPDeck/editor.html> in Chrome oder Edge öffnen (oder `tools/editor/jpdeck-editor.html` als Datei), **Mit JPDeck verbinden** (USB-Port des Boards, COM-Port darf nirgends sonst offen sein).
 2. **Neu** oder **Kopie**, Name eintragen, Raster wählen.
 3. Eine **Kachel anklicken**: Beschriftung, **Farbe** (Farbwähler oder Palette), **Aktion**. Die Schnellauswahl füllt gängige Tasten vor. Kacheln lassen sich **ziehen**: auf einen leeren Platz verschiebt, auf eine belegte Kachel tauscht beide.
-4. **Auf DeckPad speichern**: das Gerät übernimmt das Profil sofort. **Auf dem Gerät aktivieren** schaltet es um.
+4. **Auf JPDeck speichern**: das Gerät übernimmt das Profil sofort. **Auf dem Gerät aktivieren** schaltet es um.
 
 Tastenkombination: Modifier ankreuzen, Taste per Tastendruck aufnehmen oder aus der Liste wählen. **Programm starten:** Typ „Programm, Datei oder Link starten“, z. B. `notepad`, `calc`, `C:\Pfad\programm.exe` oder `https://…`; das Gerät drückt Win+R, tippt den Text und bestätigt mit Enter.
 
@@ -98,12 +98,12 @@ See the example above.
 **Quick keys** below the grid (on every profile page): **Standard** always jumps to the profile `standard`. **P1–P5** jump to the profile assigned in the editor under **Schnellwahl am Gerät** (stored device-wide in `config.json` as `quick`). Unassigned keys are dimmed and do nothing, the active profile has a blue outline. If an assigned profile is deleted, the key becomes free again.
 
 ### Creating profiles
-On first start **Standard** and **Bambu Studio** are created as examples. New profiles are created on the PC in the **DeckPad Editor** (`tools/editor/deckpad-editor.html`, Chrome or Edge on Windows):
+On first start **Standard** and **Bambu Studio** are created as examples. New profiles are created on the PC in the **JPDeck Editor** (`tools/editor/jpdeck-editor.html`, Chrome or Edge on Windows):
 
-1. Open <https://jppeterson-lab.github.io/DeckPad/editor.html> in Chrome or Edge (or `tools/editor/deckpad-editor.html` as a file), **Mit DeckPad verbinden** (the board's USB port; the COM port must not be open elsewhere).
+1. Open <https://jppeterson-lab.github.io/JPDeck/editor.html> in Chrome or Edge (or `tools/editor/jpdeck-editor.html` as a file), **Mit JPDeck verbinden** (the board's USB port; the COM port must not be open elsewhere).
 2. **Neu** (new) or **Kopie** (copy), enter a name, choose the grid.
 3. **Click a tile**: label, **colour** (picker or palette), **action**. The quick-pick fills in common keys. Tiles can be **dragged**: dropping on an empty slot moves, dropping on an occupied tile swaps both.
-4. **Auf DeckPad speichern** (save): the device applies the profile immediately. **Auf dem Gerät aktivieren** switches to it.
+4. **Auf JPDeck speichern** (save): the device applies the profile immediately. **Auf dem Gerät aktivieren** switches to it.
 
 Key combination: tick the modifiers, capture the key by pressing it or pick it from the list. **Start a program:** type "Programm, Datei oder Link starten", e.g. `notepad`, `calc`, `C:\path\program.exe` or `https://…`; the device presses Win+R, types the text and confirms with Enter.
 

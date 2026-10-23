@@ -1,4 +1,4 @@
-# DeckPad Wiki
+# JPDeck Wiki
 
 **[Deutsch](#deutsch) · [English](#english)**
 
@@ -6,7 +6,7 @@
 
 ## Deutsch
 
-DeckPad ist ein **Stream-Deck-artiges Touch-Pad** auf dem Waveshare ESP32-S3-Touch-LCD-7B (7", 1024×600). Kacheln auf dem Display lösen am Windows-PC Lautstärke, Medientasten und Tastenkombinationen aus. Für den PC ist das Board eine **Tastatur plus ein COM-Port**. Tasten und Einstellungen sind in **Profilen** abgelegt, pro Programm eines. Zusätzlich gibt es einen Taschenrechner und einen Küchentimer mit Stoppuhr. Das Projekt ist ein **ESP-IDF-Projekt** (Arduino-ESP32 als Komponente), ohne WLAN und ohne OTA.
+JPDeck (bis v0.6.1 „DeckPad“) ist ein **Stream-Deck-artiges Touch-Pad** auf dem Waveshare ESP32-S3-Touch-LCD-7B (7", 1024×600). Kacheln auf dem Display lösen am Windows-PC Lautstärke, Medientasten und Tastenkombinationen aus. Für den PC ist das Board eine **Tastatur plus ein COM-Port**. Tasten und Einstellungen sind in **Profilen** abgelegt, pro Programm eines. Zusätzlich gibt es einen Taschenrechner und einen Küchentimer mit Stoppuhr. Das Projekt ist ein **ESP-IDF-Projekt** (Arduino-ESP32 als Komponente), ohne WLAN und ohne OTA.
 
 | Seite | Inhalt |
 |---|---|
@@ -22,7 +22,7 @@ DeckPad ist ein **Stream-Deck-artiges Touch-Pad** auf dem Waveshare ESP32-S3-Tou
 
 ## English
 
-DeckPad is a **Stream-Deck-style touch pad** on the Waveshare ESP32-S3-Touch-LCD-7B (7", 1024×600). Tiles on the display trigger volume, media keys and key combinations on the Windows PC. To the PC the board is a **keyboard plus a COM port**. Keys and settings are stored in **profiles**, one per program. There is also a calculator and a kitchen timer with stopwatch. The project is an **ESP-IDF project** (Arduino-ESP32 as a component), with no Wi-Fi and no OTA.
+JPDeck (called "DeckPad" until v0.6.1) is a **Stream-Deck-style touch pad** on the Waveshare ESP32-S3-Touch-LCD-7B (7", 1024×600). Tiles on the display trigger volume, media keys and key combinations on the Windows PC. To the PC the board is a **keyboard plus a COM port**. Keys and settings are stored in **profiles**, one per program. There is also a calculator and a kitchen timer with stopwatch. The project is an **ESP-IDF project** (Arduino-ESP32 as a component), with no Wi-Fi and no OTA.
 
 | Page | Content |
 |---|---|

@@ -7,7 +7,7 @@
 ## Deutsch
 
 ### Wie sich das Board anmeldet
-Der native USB-Port meldet ein **Composite-Gerät** (Hersteller „JPPeterson-lab“, Produkt „DeckPad“) mit:
+Der native USB-Port meldet ein **Composite-Gerät** (Hersteller „JPPeterson-lab“, Produkt „JPDeck“) mit:
 - **HID-Tastatur** (Tasten und Modifier),
 - **HID Consumer Control** (Lautstärke, Play/Pause, …),
 - **CDC** (virtueller COM-Port, in Windows unter *Anschlüsse (COM & LPT)*).
@@ -20,7 +20,7 @@ Zeilenbasiert, Abschluss mit Enter (`\n` oder `\r\n`), Groß-/Kleinschreibung eg
 | Befehl | Antwort |
 |---|---|
 | `PING` | `PONG` |
-| `VER` | `DECKPAD <Version>` |
+| `VER` | `JPDECK <Version>` |
 | `LIST` | eine JSON-Zeile mit allen Profilen und dem aktiven |
 | `GET <id>` | das Profil als eine JSON-Zeile |
 | `PUT <id> <json>` | Profil anlegen/überschreiben → `OK` oder `ERR <Grund>` |
@@ -49,7 +49,7 @@ Das Gerät schickt von sich aus nur bei Kacheln vom Typ `host` etwas: `ACTION <s
 ## English
 
 ### How the board enumerates
-The native USB port reports a **composite device** (manufacturer "JPPeterson-lab", product "DeckPad") with:
+The native USB port reports a **composite device** (manufacturer "JPPeterson-lab", product "JPDeck") with:
 - **HID keyboard** (keys and modifiers),
 - **HID Consumer Control** (volume, play/pause, …),
 - **CDC** (virtual COM port, under *Ports (COM & LPT)* in Windows).
@@ -62,7 +62,7 @@ Line based, terminated with Enter (`\n` or `\r\n`), case-insensitive, baud rate 
 | Command | Reply |
 |---|---|
 | `PING` | `PONG` |
-| `VER` | `DECKPAD <version>` |
+| `VER` | `JPDECK <version>` |
 | `LIST` | one JSON line with all profiles and the active one |
 | `GET <id>` | the profile as one JSON line |
 | `PUT <id> <json>` | create/overwrite a profile → `OK` or `ERR <reason>` |
