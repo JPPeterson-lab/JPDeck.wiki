@@ -4,6 +4,7 @@
 * [Hardware](Hardware)
 * [Inbetriebnahme / Getting started](Inbetriebnahme)
 * [Profile und Aktionen / Profiles and actions](Profile)
+* [3D-Navigation](3D-Navigation)
 * [Icons und Auto-Profilwechsel](Auto-Profilwechsel)
 * [USB und CDC](USB-und-CDC)
 * [Diagnose / Troubleshooting](Diagnose-und-Fehlersuche)

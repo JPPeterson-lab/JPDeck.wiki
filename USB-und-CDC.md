@@ -10,6 +10,7 @@
 Der native USB-Port meldet ein **Composite-Gerät** (Hersteller „JPPeterson-lab“, Produkt „JPDeck“) mit:
 - **HID-Tastatur** (Tasten und Modifier),
 - **HID Consumer Control** (Lautstärke, Play/Pause, …),
+- **HID-Maus** (seit v0.8.0, für die [3D-Navigation](3D-Navigation): Bewegung, Mausrad, fünf Tasten),
 - **CDC** (virtueller COM-Port, in Windows unter *Anschlüsse (COM & LPT)*).
 
 Der Treiber `usbser` bringt Windows 10/11 mit. Voraussetzung ist, dass IO5 des IO-Expanders auf USB steht (siehe [Hardware](Hardware)).
@@ -52,6 +53,7 @@ Das Gerät schickt von sich aus nur bei Kacheln vom Typ `host` etwas: `ACTION <s
 The native USB port reports a **composite device** (manufacturer "JPPeterson-lab", product "JPDeck") with:
 - **HID keyboard** (keys and modifiers),
 - **HID Consumer Control** (volume, play/pause, …),
+- **HID mouse** (since v0.8.0, for the [3D navigation](3D-Navigation): movement, wheel, five buttons),
 - **CDC** (virtual COM port, under *Ports (COM & LPT)* in Windows).
 
 The `usbser` driver ships with Windows 10/11. It requires IO5 of the IO expander to be set to USB (see [Hardware](Hardware)).

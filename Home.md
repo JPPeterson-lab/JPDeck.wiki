@@ -13,6 +13,7 @@ JPDeck (bis v0.6.1 „DeckPad“) ist ein **Stream-Deck-artiges Touch-Pad** auf 
 | [Hardware](Hardware) | Board, die zwei USB-Buchsen, USB/CAN-Umschaltung, Speicher |
 | [Inbetriebnahme](Inbetriebnahme) | Web-Installer, erster Test am PC, Bedienung |
 | [Profile](Profile) | Profile, Kacheln, Aktionen, Tastennamen, JSON-Format |
+| [3D-Navigation](3D-Navigation) | Touch-Fläche wie eine Space Mouse: Drehen, Schwenken, Zoomen in CAD |
 | [Icons und Auto-Profilwechsel](Auto-Profilwechsel) | Icons auf Kacheln, Helfer für den automatischen Profilwechsel |
 | [USB und CDC](USB-und-CDC) | wie sich das Board am PC anmeldet, COM-Befehle |
 | [Diagnose und Fehlersuche](Diagnose-und-Fehlersuche) | PC erkennt nichts, Tasten reagieren nicht, Speicher |
@@ -29,6 +30,7 @@ JPDeck (called "DeckPad" until v0.6.1) is a **Stream-Deck-style touch pad** on t
 | [Hardware](Hardware) | board, the two USB ports, USB/CAN switch, storage |
 | [Getting started](Inbetriebnahme) | web installer, first test on the PC, operation |
 | [Profiles](Profile) | profiles, tiles, actions, key names, JSON format |
+| [3D navigation](3D-Navigation) | touch surface like a Space Mouse: orbit, pan, zoom in CAD |
 | [Icons and auto switch](Auto-Profilwechsel) | icons on tiles, helper for the automatic profile switch |
 | [USB and CDC](USB-und-CDC) | how the board enumerates on the PC, COM commands |
 | [Troubleshooting](Diagnose-und-Fehlersuche) | PC detects nothing, keys do not react, memory |
