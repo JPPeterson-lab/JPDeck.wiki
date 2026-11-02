@@ -19,7 +19,8 @@ Die 3D-Navigation macht aus dem Display eine **leere Touch-Fläche** für CAD-Pr
 | 1 Finger ziehen | Ansicht **drehen** (Orbit) |
 | 2 Finger ziehen | Ansicht **schwenken** (Pan) |
 | 2 Finger auseinander/zusammen | **Zoom** (Mausrad-Rasten) |
-| 3 Finger drehen | Ansicht **rollen** (um die Blickachse) |
+| 3 Finger kurz **antippen** | **Alles einpassen** (Ansicht auf das ganze Modell) |
+| 3 Finger drehen | nur Blender: Ansicht **rollen** (um die Blickachse) |
 
 Der **erste Kontakt** legt den Nullpunkt fest, egal wo auf der Fläche. Ein einfaches Tippen löst nichts aus (erst nach ca. 8 Pixeln Bewegung wird die Maustaste gedrückt). Die Kreise auf der Fläche zeigen, welche Finger erkannt werden.
 
@@ -36,7 +37,8 @@ Der **erste Kontakt** legt den Nullpunkt fest, egal wo auf der Fläche. Ein einf
 | Blender | Mitteltaste | Shift + Mitteltaste | Mausrad | Alles (Pos1) |
 
 Bitte prüfen: Die Belegungen stammen aus der Dokumentation und aus Nutzerberichten der Hersteller-Foren. Sie lassen sich in diesen Programmen teilweise ändern und können sich je nach Version unterscheiden.
-**Rollen (3 Finger):** Blender hat dafür eine Tastenfolge (Strg+Shift+Ziffernblock 4/6, alle ca. 12 Grad ein Druck). Fusion 360, Shapr3D und Bambu Studio kennen **kein Rollen per Maus**; dort fährt das JPDeck die Maus auf einer Kreisbahn, was nur bei freiem Orbit/Trackball-Modus des Programms rollt (in Fusion z. B. „Freier Orbit“). Ohne diesen Modus bewirkt die Geste dort nichts Sinnvolles.
+**3 Finger antippen = Alles einpassen:** kurz mit drei Fingern auf die Fläche tippen, ohne sie zu bewegen. Gesendet wird die Taste des Programms: Fusion 360 `F6`, Bambu Studio `Z`, Blender `Pos1`. Für Shapr3D ist noch keine Taste hinterlegt (die Fläche meldet das).
+**Rollen (3 Finger drehen):** nur in Blender (Strg+Shift+Ziffernblock 4/6, alle ca. 12 Grad ein Druck). Fusion 360, Shapr3D und Bambu Studio kennen **kein Rollen per Maus**, dort bewirkt Bewegen mit drei Fingern nichts.
 
 **Bambu Studio:** Dort dreht die linke Maustaste die Ansicht, **verschiebt aber ein Objekt, wenn der Zeiger darauf steht**. Den Zeiger vorher auf eine freie Stelle legen.
 
@@ -77,7 +79,8 @@ The 3D navigation turns the display into an **empty touch surface** for CAD prog
 | drag 1 finger | **orbit** the view |
 | drag 2 fingers | **pan** the view |
 | 2 fingers apart/together | **zoom** (mouse wheel notches) |
-| rotate 3 fingers | **roll** the view (around the viewing axis) |
+| **tap** 3 fingers briefly | **fit all** (view the whole model) |
+| rotate 3 fingers | Blender only: **roll** the view (around the viewing axis) |
 
 The **first contact** sets the zero point, wherever it lands on the surface. A simple tap does nothing (the mouse button is only pressed after about 8 pixels of movement). The circles on the surface show which fingers are detected.
 
@@ -94,7 +97,8 @@ The **first contact** sets the zero point, wherever it lands on the surface. A s
 | Blender | middle button | Shift + middle button | wheel | All (Home) |
 
 Please verify: the mappings come from documentation and vendor forum reports. In some programs they can be changed and may differ between versions.
-**Roll (3 fingers):** Blender has a key sequence for it (Ctrl+Shift+numpad 4/6, one press about every 12 degrees). Fusion 360, Shapr3D and Bambu Studio have **no mouse roll**; there the JPDeck moves the mouse on a circular path, which only rolls if the program is in free-orbit/trackball mode (in Fusion e.g. "Free Orbit"). Without that mode the gesture does nothing useful there.
+**Tap 3 fingers = fit all:** tap the surface briefly with three fingers without moving them. The program's key is sent: Fusion 360 `F6`, Bambu Studio `Z`, Blender `Home`. No key is stored for Shapr3D yet (the surface says so).
+**Roll (rotate 3 fingers):** Blender only (Ctrl+Shift+numpad 4/6, one press about every 12 degrees). Fusion 360, Shapr3D and Bambu Studio have **no mouse roll**, moving three fingers does nothing there.
 
 **Bambu Studio:** there the left mouse button orbits the view, **but moves an object if the pointer is on it**. Place the pointer on an empty spot first.
 
