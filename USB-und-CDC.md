@@ -30,6 +30,8 @@ Zeilenbasiert, Abschluss mit Enter (`\n` oder `\r\n`), Groß-/Kleinschreibung eg
 | `QUICK <id1> … <id5>` | Tasten P1–P5 belegen (`-` = frei) → `OK`; `LIST` liefert die Belegung als `quick` |
 | `TIME <Unix-Sekunden UTC>` | Uhrzeit setzen → `OK` |
 | `DO <typ> <angabe>` (Gerät → PC) | im Modus „Tasten am PC ausführen“: Aktion für den Helfer |
+| `IDLE <sekunden> <helligkeit>` | Display-Ruhezustand: Sekunden bis zum Abdunkeln (0 = nie), Helligkeit in % (0 = ganz aus bis zum Antippen) → `OK`; `LIST` liefert `idle` |
+| `LIVE vol=45 mute=0 mic=1 cpu=23 ram=61` (PC → Gerät) | Messwerte des Helfers, einmal pro Sekunde, ohne Antwort |
 | `ACTIVE <programm.exe>` | Vordergrundprogramm melden (PC-Helfer) → `OK` / `OK aus` |
 | `ICONBEGIN <id> <w> <h>` / `ICONDATA <base64>` / `ICONEND` | Icon hochladen (je `OK`/`ERR …`) |
 | `ICONLIST` / `ICONGET <id>` / `ICONDEL <id>` | Icons auflisten, lesen (`ICON <w> <h> <base64>`), löschen |
@@ -73,6 +75,8 @@ Line based, terminated with Enter (`\n` or `\r\n`), case-insensitive, baud rate 
 | `QUICK <id1> … <id5>` | assign keys P1–P5 (`-` = free) → `OK`; `LIST` returns the assignment as `quick` |
 | `TIME <unix seconds UTC>` | set the time → `OK` |
 | `DO <type> <spec>` (device → PC) | in "run keys on the PC" mode: action for the helper |
+| `IDLE <seconds> <brightness>` | display idle state: seconds until dimming (0 = never), brightness in % (0 = fully off until touched) → `OK`; `LIST` returns `idle` |
+| `LIVE vol=45 mute=0 mic=1 cpu=23 ram=61` (PC → device) | readings from the helper, once per second, no reply |
 | `ACTIVE <program.exe>` | report foreground program (PC helper) → `OK` / `OK aus` |
 | `ICONBEGIN <id> <w> <h>` / `ICONDATA <base64>` / `ICONEND` | upload an icon (each `OK`/`ERR …`) |
 | `ICONLIST` / `ICONGET <id>` / `ICONDEL <id>` | list, read (`ICON <w> <h> <base64>`), delete icons |

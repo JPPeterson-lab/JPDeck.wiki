@@ -19,7 +19,7 @@ Die 3D-Navigation macht aus dem Display eine **leere Touch-Fläche** für CAD-Pr
 | 1 Finger ziehen | Ansicht **drehen** (Orbit) |
 | 2 Finger ziehen | Ansicht **schwenken** (Pan) |
 | 2 Finger auseinander/zusammen | **Zoom** (Mausrad-Rasten) |
-| 3 und mehr Finger | ohne Funktion (für später reserviert) |
+| 3 Finger drehen | Ansicht **rollen** (um die Blickachse) |
 
 Der **erste Kontakt** legt den Nullpunkt fest, egal wo auf der Fläche. Ein einfaches Tippen löst nichts aus (erst nach ca. 8 Pixeln Bewegung wird die Maustaste gedrückt). Die Kreise auf der Fläche zeigen, welche Finger erkannt werden.
 
@@ -36,7 +36,21 @@ Der **erste Kontakt** legt den Nullpunkt fest, egal wo auf der Fläche. Ein einf
 | Blender | Mitteltaste | Shift + Mitteltaste | Mausrad | Alles (Pos1) |
 
 Bitte prüfen: Die Belegungen stammen aus der Dokumentation und aus Nutzerberichten der Hersteller-Foren. Sie lassen sich in diesen Programmen teilweise ändern und können sich je nach Version unterscheiden.
+**Rollen (3 Finger):** Blender hat dafür eine Tastenfolge (Strg+Shift+Ziffernblock 4/6, alle ca. 12 Grad ein Druck). Fusion 360, Shapr3D und Bambu Studio kennen **kein Rollen per Maus**; dort fährt das JPDeck die Maus auf einer Kreisbahn, was nur bei freiem Orbit/Trackball-Modus des Programms rollt (in Fusion z. B. „Freier Orbit“). Ohne diesen Modus bewirkt die Geste dort nichts Sinnvolles.
+
 **Bambu Studio:** Dort dreht die linke Maustaste die Ansicht, **verschiebt aber ein Objekt, wenn der Zeiger darauf steht**. Den Zeiger vorher auf eine freie Stelle legen.
+
+### Streifen-Seiten
+Eine Kachel vom Typ **Streifen** öffnet eine Fläche, auf der **nur eine Richtung zählt**, wie ein großes Scrollrad. Der erste Kontakt ist der Nullpunkt, die Fläche geht also blind. Mit den Tasten **−/+** stellen Sie die Empfindlichkeit ein, **Richtung** kehrt sie um.
+
+| Streifen | Geste | Wirkung am PC |
+|---|---|---|
+| `scroll` | senkrecht ziehen | Mausrad (Finger nach unten = Inhalt nach unten) |
+| `hscroll` | waagerecht ziehen | waagerechtes Mausrad |
+| `timeline` | waagerecht ziehen | Pfeil links/rechts, ein Druck je ca. 20 Pixel; mit **2 Fingern** Shift dazu (große Schritte) |
+| `zoom` | senkrecht ziehen | Strg + Mausrad (Finger nach oben = hineinzoomen) |
+
+Beispiele: `timeline` für Einzelbilder in Videoschnitt und Playern, `zoom` für Zeitleisten und Bilder.
 
 ### Grenzen
 - Eine flache Fläche gibt keine Rückmeldung zu Kraft oder Zug; Zoomen läuft über den Fingerabstand und kommt in Rasten des Mausrads an.
@@ -63,7 +77,7 @@ The 3D navigation turns the display into an **empty touch surface** for CAD prog
 | drag 1 finger | **orbit** the view |
 | drag 2 fingers | **pan** the view |
 | 2 fingers apart/together | **zoom** (mouse wheel notches) |
-| 3 or more fingers | no function (reserved) |
+| rotate 3 fingers | **roll** the view (around the viewing axis) |
 
 The **first contact** sets the zero point, wherever it lands on the surface. A simple tap does nothing (the mouse button is only pressed after about 8 pixels of movement). The circles on the surface show which fingers are detected.
 
@@ -80,7 +94,21 @@ The **first contact** sets the zero point, wherever it lands on the surface. A s
 | Blender | middle button | Shift + middle button | wheel | All (Home) |
 
 Please verify: the mappings come from documentation and vendor forum reports. In some programs they can be changed and may differ between versions.
+**Roll (3 fingers):** Blender has a key sequence for it (Ctrl+Shift+numpad 4/6, one press about every 12 degrees). Fusion 360, Shapr3D and Bambu Studio have **no mouse roll**; there the JPDeck moves the mouse on a circular path, which only rolls if the program is in free-orbit/trackball mode (in Fusion e.g. "Free Orbit"). Without that mode the gesture does nothing useful there.
+
 **Bambu Studio:** there the left mouse button orbits the view, **but moves an object if the pointer is on it**. Place the pointer on an empty spot first.
+
+### Strip pages
+A tile of type **Streifen** (strip) opens a surface where **only one direction counts**, like a big scroll wheel. The first contact is the zero point, so it works blind. The **−/+** buttons set the sensitivity, **Richtung** reverses it.
+
+| Strip | Gesture | Effect on the PC |
+|---|---|---|
+| `scroll` | drag vertically | mouse wheel (finger down = content down) |
+| `hscroll` | drag horizontally | horizontal mouse wheel |
+| `timeline` | drag horizontally | arrow left/right, one press per about 20 pixels; **2 fingers** add Shift (big steps) |
+| `zoom` | drag vertically | Ctrl + mouse wheel (finger up = zoom in) |
+
+Examples: `timeline` for single frames in video editors and players, `zoom` for timelines and images.
 
 ### Limits
 - A flat surface gives no force or pull feedback; zoom runs over finger distance and arrives as mouse wheel notches.
