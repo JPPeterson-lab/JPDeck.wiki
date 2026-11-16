@@ -42,6 +42,7 @@ Ein **Profil** gehört zu einem Programm und enthält **eigene Tasten** (frei im
 | `run` | `notepad`, `C:\Pfad\x.exe`, `https://…` | startet Programm/Datei/Link (Win+R, Text, Enter) |
 | `nav` | `fusion` `shapr3d` `bambu` `blender` | öffnet die [3D-Navigation](3D-Navigation) (Touch-Fläche wie eine Space Mouse) |
 | `strip` | `scroll` `hscroll` `timeline` `zoom` | öffnet eine [Streifen-Seite](3D-Navigation#streifen-seiten) (Scrollrad, Zeitleiste) |
+| `lever` | `derail` oder `Name=hoch/runter/stufen;…` | öffnet die [Hebel-Seite](Hebel-Zugsimulator) (Zugsimulator) |
 | `host` | frei | geht als `ACTION <spec>` über die COM-Schnittstelle an ein PC-Programm |
 
 **Tastennamen für `keys`:** Modifier `ctrl shift alt win altgr` (rechte Seite: `rctrl rshift rwin`); Buchstaben `a`–`z`, Ziffern `0`–`9`, `f1`–`f24`, `enter esc tab space backspace delete insert home end pageup pagedown up down left right printscreen scrolllock pause capslock`. Buchstaben und Ziffern folgen dem **Tastaturlayout des PCs** (`DECK_KEY_LAYOUT` in `app_config.h`, Standard Deutsch): `ctrl+z` ist die Taste mit dem Z. Sonderzeichen wie `!` oder `ß` werden nicht als Kürzel-Taste unterstützt; dafür gibt es `text`. Eine ungültige Aktion wird beim Laden zu `none`.
@@ -92,6 +93,7 @@ See the example above.
 | `run` | `notepad`, `C:\path\x.exe`, `https://…` | starts a program/file/link (Win+R, text, Enter) |
 | `nav` | `fusion` `shapr3d` `bambu` `blender` | opens the [3D navigation](3D-Navigation) (touch surface like a Space Mouse) |
 | `strip` | `scroll` `hscroll` `timeline` `zoom` | opens a [strip page](3D-Navigation#strip-pages) (scroll wheel, timeline) |
+| `lever` | `derail` or `Name=up/down/notches;…` | opens the [lever page](Hebel-Zugsimulator) (train simulator) |
 | `host` | free | sent as `ACTION <spec>` over the COM port to a PC program |
 
 **Key names for `keys`:** modifiers `ctrl shift alt win altgr` (right side: `rctrl rshift rwin`); letters `a`–`z`, digits `0`–`9`, `f1`–`f24`, `enter esc tab space backspace delete insert home end pageup pagedown up down left right printscreen scrolllock pause capslock`. Letters and digits follow the **PC's keyboard layout** (`DECK_KEY_LAYOUT` in `app_config.h`, default German): `ctrl+z` is the key labelled Z. Special characters such as `!` or `ß` are not supported as shortcut keys; use `text` for them. An invalid action becomes `none` on load.

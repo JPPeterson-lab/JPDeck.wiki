@@ -5,6 +5,7 @@
 * [Inbetriebnahme / Getting started](Inbetriebnahme)
 * [Profile und Aktionen / Profiles and actions](Profile)
 * [3D-Navigation und Streifen](3D-Navigation)
+* [Hebel für Zugsimulatoren](Hebel-Zugsimulator)
 * [Live-Werte, Ruhezustand](Live-Werte-und-Ruhezustand)
 * [Icons und Auto-Profilwechsel](Auto-Profilwechsel)
 * [USB und CDC](USB-und-CDC)
